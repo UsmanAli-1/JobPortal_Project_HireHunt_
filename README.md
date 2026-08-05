@@ -1,5 +1,5 @@
 ## live demo 
-https://hirehunt.infinityfree.me
+[https://hirehunt.infinityfree.me](https://hirehunt.free.nf/)
 
 ## Employer crediantials = (usman , usman)
 ## job seeker crediantials = (adil , adil)
